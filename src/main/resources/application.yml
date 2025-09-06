@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: uninter
+  datasource:
+    url: jdbc:mysql://localhost:3306/uninter_db?useSSL=false&serverTimezone=America/Sao_Paulo&allowPublicKeyRetrieval=true
+    username: uninter
+    password: uninter123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    defer-datasource-initialization: true
+    open-in-view: false
+  sql:
+    init:
+      mode: always
+server:
+  port: 8080
